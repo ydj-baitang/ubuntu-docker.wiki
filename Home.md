@@ -23,6 +23,7 @@ vim /etc/docker/daemon.json      ##创建daemon.json文件
 在文件daemon.json写入一下内容：
 
 {
+
     "registry-mirrors": ["https://docker.rainbond.cc"]
 }
 
